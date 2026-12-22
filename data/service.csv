@@ -1,0 +1,4 @@
+pattern_id,service_id,start_time,end_time,headway_secs
+norte,weekday,04:00:00,22:00:00,900
+norte,saturday,04:00:00,22:00:00,900
+norte,sunday,04:00:00,22:00:00,900
