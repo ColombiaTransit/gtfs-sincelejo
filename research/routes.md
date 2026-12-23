@@ -2,18 +2,26 @@
 
 A pilot of the municipality since 1 September 2025, with 15 buses and two routes. Both start and end at Carrera 4, in the car park of Brisas de Comfasucre.
 
-## Northern route
+## Salida Derecha
 
-[El Heraldo](https://www.elheraldo.co/sucre/2025/09/01/este-lunes-1-de-septiembre-empieza-a-operar-el-transporte-publico-masivo-de-pasajeros-en-sincelejo/) gives these places in order:
+A card of the municipality, without a date, lists these streets:
 
-- **Out:** Brisas de Comfasucre, towards the Variante a Tolú, Estadio 20 de Enero, Avenida Argelia, Avenida Alfonso López, Calle El Comercio, centre, Teatro Municipal, Avenida Las Peñitas, Gobernación, Avenida Sincelejito, Troncal de Occidente, Cecar.
-- **Back:** Los Alpes, Venecia, Carrera 41, Calle 25A, Florencia, Las Margaritas, Carrera 48, Libertad, Calle 12, Carrera 30, Universidad de Sucre, Carrera 24, Chacurí, Nariño, Plaza de Majagual, Argelia, El Cortijo, Carrera 4D, Estadio 20 de Enero, Carrera 4.
+- **Out:** Brisas de Comfasucre, Variante a Tolú, Calle 32 past Estadio 20 de Enero, Avenida Argelia, Avenida Alfonso López, Carrera 18 (Calle del Comercio), Calle 23 (centre, Teatro Municipal), Avenida Las Peñitas (Viva Sincelejo), Calle 25 (Gobernación de Sucre), Parque Comercial Guacarí, Avenida Sincelejito, Troncal de Occidente, turn at kilometre 1 of the road to Corozal, Cecar.
+- **Back:** Cecar, Los Alpes (Carrera 57), Calle 26 (Venecia), Carrera 41, Calle 25A, Carrera 36 (Florencia), Calle 23 (Las Margaritas), Carrera 48, Calle 13 (Libertad), Carrera 41, Calle 12, Carrera 30, Universidad de Sucre, Carrera 24, Carrera 17 (Calle Chacurí), Calle Nariño, Plaza Majagual, Avenida Argelia, El Cortijo, Carrera 4D, Estadio 20 de Enero, Carrera 4, car park Brisas de Comfasucre.
 
-## Southern route
+[El Heraldo](https://www.elheraldo.co/sucre/2025/09/01/este-lunes-1-de-septiembre-empieza-a-operar-el-transporte-publico-masivo-de-pasajeros-en-sincelejo/) describes the same route as the one to the north.
 
-No list of streets was found. The city says that Altos de la Sabana and Venecia were added to "route B" on the first day. It is not certain that B is the southern route.
+## The other route
 
-In January 2024 the city [described a ring](https://www.alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/GRACIAS-AL-TRABAJO-ARTICULADO-DEL-ALCALDE-YAHIR-ACU%C3%91A-Y-METROSABANAS-LLEG%C3%93-A-SINCELEJO-EL-PRIMER-BUS-EL%C3%89CTRICO.aspx) for a trial with one electric bus, called Ruta del Corazón. It passes Pioneros, Las Colinas, Camilo Torres and Versalles, among others. It is not known if the southern route follows it.
+No list of streets was found. The press calls it the route to the south. The city says that Altos de la Sabana and Venecia were added to "route B" on the first day. It is not certain that this is the same route.
+
+Another card, also without a date, is about 10 extra buses at night after an event in the baseball stadium. Five buses go from La Selva to La Bucaramanga and five the other way, along 33 places:
+
+La Selva, Camilo Torres, Par Vial San Carlos, Cruz de Mayo, Versalles, Tierragrata, Universidad de Sucre, Puerta Roja, Libertad, Florencia, Los Paraguitas, Venecia I, Los Alpes, Cecar, Club Sincelejo, Cruz Roja, Jamar, Santa Cecilia, Progreso, El Zumbado, Parque Santander, Plaza Cultural Majagual, Alfonso López, Las Delicias, Cortijo, 20 de Enero, Bolívar, Maizal, Argelia, Brisas de Comfasucre, Pioneros, Las Colinas, La Bucaramanga.
+
+This is a special service, so it is not in the feed.
+
+In January 2024 the city [described a ring](https://www.alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/GRACIAS-AL-TRABAJO-ARTICULADO-DEL-ALCALDE-YAHIR-ACU%C3%91A-Y-METROSABANAS-LLEG%C3%93-A-SINCELEJO-EL-PRIMER-BUS-EL%C3%89CTRICO.aspx) for a trial with one electric bus, called Ruta del Corazón. It passes Pioneros, Las Colinas, Camilo Torres and Versalles, among others. It is not known if the other route follows it.
 
 ## Service
 

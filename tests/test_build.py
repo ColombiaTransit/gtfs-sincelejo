@@ -56,21 +56,21 @@ class FeedTests(unittest.TestCase):
         signs = [r["headsign"] for r in b.read("patterns")]
         self.assertEqual(list(dict.fromkeys(signs)), ["Cecar", "Brisas de Comfasucre"])
 
-    def test_places_of_the_newspaper_are_in_order(self):
-        # Order of El Heraldo, 1 September 2025.
-        places = [(9.27906, -75.40891), (9.29357, -75.39420), (9.30154, -75.39208), (9.30245, -75.38524), (9.30800, -75.36845),
-                  (9.31176, -75.36954), (9.30847, -75.37887), (9.31263, -75.37967), (9.31501, -75.38211), (9.31039, -75.38833),
+    def test_places_of_the_city_are_in_order(self):
+        # Order of the route card of the municipality.
+        places = [(9.27906, -75.40891), (9.29357, -75.39420), (9.29727, -75.39420), (9.30098, -75.39548), (9.30154, -75.39208), (9.30245, -75.38524), (9.30810, -75.36225), (9.30800, -75.36845),
+                  (9.31176, -75.36954), (9.30847, -75.37887), (9.31263, -75.37967), (9.31418, -75.38132), (9.31223, -75.38315), (9.31344, -75.38402), (9.31039, -75.38833),
                   (9.31512, -75.38958), (9.31276, -75.39484), (9.30600, -75.39710), (9.29601, -75.39490), (9.28750, -75.40450),
                   (9.28187, -75.40944), (9.27906, -75.41164)]
-        line, last = self.lines["norte"], -1
+        line, last = self.lines["derecha"], -1
         for place in places:
             found = [p[0] for p in line if p[0] > last and dist(p[1:], place) < 90]
             self.assertTrue(found, place)
             last = found[0]
 
     def test_buses_follow_the_one_way_streets_in_the_centre(self):
-        # Carrera 17 runs south, Carrera 20 north, Calle 23 east.
-        streets = [((9.30160, -75.39620), (9.29357, -75.39420)), ((9.29790, -75.39300), (9.30130, -75.39372)),
+        # Carrera 17 runs south, Carrera 18 north, Calle 23 east.
+        streets = [((9.30160, -75.39620), (9.29357, -75.39420)), ((9.29727, -75.39420), (9.29900, -75.39517)),
                    ((9.30134, -75.39370), (9.30215, -75.39030))]
         seen = 0
         for pid, line in self.lines.items():
