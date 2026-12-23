@@ -13,7 +13,7 @@ import build_gtfs as b
 def dist(a, c):
     return math.hypot((a[0] - c[0]) * 110600, (a[1] - c[1]) * 109845)
 
-LINES, PATTERNS = 1, 1
+LINES, PATTERNS = 2, 2
 
 
 class FeedTests(unittest.TestCase):
@@ -49,24 +49,34 @@ class FeedTests(unittest.TestCase):
             for (_, x), (_, y) in zip(self.patterns[pid], self.patterns[pid][1:]):
                 self.assertGreater(y, x, pid)
 
-    def test_the_route_is_a_loop(self):
+    def test_both_routes_are_loops(self):
         for pid, stops in self.patterns.items():
             self.assertEqual(stops[0][0], stops[-1][0], pid)
             self.assertTrue(all(x[0] != y[0] for x, y in zip(stops, stops[1:])), pid)
-        signs = [r["headsign"] for r in b.read("patterns")]
-        self.assertEqual(list(dict.fromkeys(signs)), ["Cecar", "Brisas de Comfasucre"])
+        for pid, far in (("derecha", "Cecar"), ("izquierda", "El Progreso")):
+            signs = [r["headsign"] for r in b.read("patterns") if r["pattern_id"] == pid]
+            self.assertEqual(list(dict.fromkeys(signs)), [far, "Brisas de Comfasucre"])
 
     def test_places_of_the_city_are_in_order(self):
-        # Order of the route card of the municipality.
-        places = [(9.27906, -75.40891), (9.29357, -75.39420), (9.29727, -75.39420), (9.30098, -75.39548), (9.30154, -75.39208), (9.30245, -75.38524), (9.30810, -75.36225), (9.30800, -75.36845),
-                  (9.31176, -75.36954), (9.30847, -75.37887), (9.31263, -75.37967), (9.31418, -75.38132), (9.31223, -75.38315), (9.31344, -75.38402), (9.31039, -75.38833),
-                  (9.31512, -75.38958), (9.31276, -75.39484), (9.30600, -75.39710), (9.29601, -75.39490), (9.28750, -75.40450),
-                  (9.28187, -75.40944), (9.27906, -75.41164)]
-        line, last = self.lines["derecha"], -1
-        for place in places:
-            found = [p[0] for p in line if p[0] > last and dist(p[1:], place) < 90]
-            self.assertTrue(found, place)
-            last = found[0]
+        # Order of the two route cards of the municipality.
+        cards = {
+            "derecha": [(9.27906, -75.40891), (9.29357, -75.39420), (9.29727, -75.39420), (9.30098, -75.39548), (9.30154, -75.39208),
+                        (9.30245, -75.38524), (9.30810, -75.36225), (9.30800, -75.36845), (9.31176, -75.36954), (9.30847, -75.37887),
+                        (9.31263, -75.37967), (9.31418, -75.38132), (9.31223, -75.38315), (9.31344, -75.38402), (9.31039, -75.38833),
+                        (9.31512, -75.38958), (9.31680, -75.39410), (9.31560, -75.39710), (9.30970, -75.39850), (9.30430, -75.39580),
+                        (9.30310, -75.39840), (9.29670, -75.39520), (9.29320, -75.39810), (9.28850, -75.39920), (9.28187, -75.40944),
+                        (9.27906, -75.41164)],
+            "izquierda": [(9.28844, -75.41126), (9.29342, -75.40987), (9.29744, -75.40968), (9.29715, -75.41188), (9.30013, -75.41175),
+                          (9.30840, -75.40830), (9.30706, -75.39867), (9.30093, -75.39611), (9.30210, -75.38790), (9.29459, -75.38342),
+                          (9.28970, -75.38370), (9.29350, -75.39100), (9.29920, -75.38090), (9.29960, -75.38385), (9.29795, -75.39309),
+                          (9.30346, -75.39420), (9.30820, -75.39980), (9.30830, -75.40650), (9.31250, -75.41260), (9.30013, -75.41175),
+                          (9.29715, -75.41188), (9.29004, -75.40936), (9.28416, -75.40734), (9.27906, -75.40891), (9.27906, -75.41164)]}
+        for pid, places in cards.items():
+            last = -1
+            for place in places:
+                found = [p[0] for p in self.lines[pid] if p[0] > last and dist(p[1:], place) < 90]
+                self.assertTrue(found, (pid, place))
+                last = found[0]
 
     def test_buses_follow_the_one_way_streets_in_the_centre(self):
         # Carrera 17 runs south, Carrera 18 north, Calle 23 east.

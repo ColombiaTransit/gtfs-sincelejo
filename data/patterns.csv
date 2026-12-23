@@ -9,60 +9,133 @@ derecha,derecha,0,7,e-calle-32-con-carrera-7-1,1884.4,399,Cecar
 derecha,derecha,0,8,e-calle-32-con-carrera-9b-1,2218.0,470,Cecar
 derecha,derecha,0,9,e-calle-32-con-carrera-11-1,2513.0,532,Cecar
 derecha,derecha,0,10,e-calle-32-con-carrera-14-1,2805.8,594,Cecar
-derecha,derecha,0,11,e-calle-32-con-carrera-16-1,3153.9,668,Cecar
-derecha,derecha,0,12,e-calle-32-con-calle-31-1,3502.6,742,Cecar
-derecha,derecha,0,13,e-carrera-18-con-calle-28-1,3794.2,804,Cecar
-derecha,derecha,0,14,e-carrera-18-con-calle-25-1,4073.7,863,Cecar
-derecha,derecha,0,15,e-calle-23-con-carrera-19-1,4355.6,922,Cecar
+derecha,derecha,0,11,e-calle-32-con-carrera-16-1,3153.8,668,Cecar
+derecha,derecha,0,12,e-calle-32-con-calle-31-1,3502.5,742,Cecar
+derecha,derecha,0,13,e-carrera-18-con-calle-28-1,3794.1,803,Cecar
+derecha,derecha,0,14,e-carrera-18-con-calle-25-1,4073.6,863,Cecar
+derecha,derecha,0,15,e-calle-23-con-carrera-19-1,4355.5,922,Cecar
 derecha,derecha,0,16,i-teatro-municipal-1,4631.7,981,Cecar
 derecha,derecha,0,17,i-clinica-las-penitas-1,5085.0,1077,Cecar
 derecha,derecha,0,18,i-gobernacion-de-sucre-1,5460.6,1156,Cecar
-derecha,derecha,0,19,e-calle-32-con-transversal-28a-1,5708.9,1209,Cecar
+derecha,derecha,0,19,e-calle-32-con-transversal-28a-1,5708.8,1209,Cecar
 derecha,derecha,0,20,e-calle-32-con-transversal-31-1,6055.0,1282,Cecar
-derecha,derecha,0,21,e-calle-32a-con-carrera-36-1,6326.7,1340,Cecar
-derecha,derecha,0,22,e-calle-32a-cerca-de-carrera-49a-1,6598.3,1397,Cecar
-derecha,derecha,0,23,e-calle-32a-con-calle-38-1,6855.5,1452,Cecar
-derecha,derecha,0,24,e-troncal-de-occidente-con-calle-38-1,7134.4,1511,Cecar
+derecha,derecha,0,21,e-calle-32a-con-carrera-36-1,6326.6,1340,Cecar
+derecha,derecha,0,22,e-calle-32a-cerca-de-calle-32-1,6598.3,1397,Cecar
+derecha,derecha,0,23,e-calle-32a-con-calle-38-1,6855.4,1452,Cecar
+derecha,derecha,0,24,e-troncal-de-occidente-con-calle-38-1,7134.3,1511,Cecar
 derecha,derecha,0,25,i-clinica-la-concepcion-1,7413.3,1570,Cecar
-derecha,derecha,0,26,i-cecar-1,8997.9,1906,Brisas de Comfasucre
-derecha,derecha,0,27,e-carrera-57-cerca-de-via-interna-cecar-1,9290.4,1968,Brisas de Comfasucre
+derecha,derecha,0,26,i-cecar-1,8997.8,1905,Brisas de Comfasucre
+derecha,derecha,0,27,e-carrera-57-cerca-de-via-interna-cecar-1,9290.3,1967,Brisas de Comfasucre
 derecha,derecha,0,28,e-calle-26-con-carrera-55-1,9610.0,2035,Brisas de Comfasucre
-derecha,derecha,0,29,e-calle-26-con-carrera-53-1,9961.4,2110,Brisas de Comfasucre
+derecha,derecha,0,29,e-calle-26-con-carrera-53-1,9961.3,2110,Brisas de Comfasucre
 derecha,derecha,0,30,e-calle-26-con-carrera-50-1,10350.5,2192,Brisas de Comfasucre
 derecha,derecha,0,31,e-calle-26-con-carrera-43-1,10676.9,2261,Brisas de Comfasucre
-derecha,derecha,0,32,e-calle-25a-con-carrera-40-1,10902.1,2309,Brisas de Comfasucre
-derecha,derecha,0,33,e-carrera-36-con-calle-24b-1,11226.4,2378,Brisas de Comfasucre
+derecha,derecha,0,32,e-calle-25a-con-carrera-40-1,10902.0,2309,Brisas de Comfasucre
+derecha,derecha,0,33,e-carrera-36-con-calle-24b-1,11226.4,2377,Brisas de Comfasucre
 derecha,derecha,0,34,e-calle-23c-con-carrera-36a-1,11529.6,2442,Brisas de Comfasucre
 derecha,derecha,0,35,e-calle-23-con-carrera-41-1,11829.9,2505,Brisas de Comfasucre
 derecha,derecha,0,36,e-calle-23-con-carrera-48-1,12135.2,2570,Brisas de Comfasucre
-derecha,derecha,0,37,e-calle-13-con-carrera-47-1,12427.9,2632,Brisas de Comfasucre
-derecha,derecha,0,38,e-calle-13-con-carrera-41-1,12677.9,2685,Brisas de Comfasucre
-derecha,derecha,0,39,e-calle-12-con-carrera-37-1,12988.9,2751,Brisas de Comfasucre
-derecha,derecha,0,40,e-calle-12-con-carrera-31-1,13283.5,2813,Brisas de Comfasucre
+derecha,derecha,0,37,e-calle-13-con-carrera-47-1,12427.8,2632,Brisas de Comfasucre
+derecha,derecha,0,38,e-calle-13-con-carrera-41-1,12677.8,2685,Brisas de Comfasucre
+derecha,derecha,0,39,e-calle-12-con-carrera-37-1,12988.8,2751,Brisas de Comfasucre
+derecha,derecha,0,40,e-calle-12-con-carrera-31-1,13283.4,2813,Brisas de Comfasucre
 derecha,derecha,0,41,e-carrera-30-con-calle-10-1,13607.7,2882,Brisas de Comfasucre
-derecha,derecha,0,42,i-universidad-de-sucre-1,13970.0,2959,Brisas de Comfasucre
-derecha,derecha,0,43,e-calle-5a-con-carrera-24f-1,14292.3,3027,Brisas de Comfasucre
-derecha,derecha,0,44,e-carrera-20-con-carrera-19a-1,14557.5,3083,Brisas de Comfasucre
-derecha,derecha,0,45,e-carrera-24-con-calle-7-1,14852.1,3145,Brisas de Comfasucre
-derecha,derecha,0,46,e-carrera-24-con-calle-11-1,15131.6,3205,Brisas de Comfasucre
-derecha,derecha,0,47,e-carrera-24-con-calle-12-1,15427.0,3267,Brisas de Comfasucre
-derecha,derecha,0,48,e-calle-14-con-carrera-20-1,15731.8,3332,Brisas de Comfasucre
-derecha,derecha,0,49,e-calle-15-con-carrera-19-1,16021.5,3393,Brisas de Comfasucre
-derecha,derecha,0,50,e-carrera-16a-con-calle-18c-1,16395.5,3472,Brisas de Comfasucre
-derecha,derecha,0,51,e-carrera-17-con-calle-22-1,16709.5,3539,Brisas de Comfasucre
-derecha,derecha,0,52,e-carrera-17-con-calle-25a-1,17014.9,3603,Brisas de Comfasucre
-derecha,derecha,0,53,e-carrera-17-con-calle-28a-1,17333.2,3671,Brisas de Comfasucre
-derecha,derecha,0,54,e-carrera-17-con-calle-32-1,17629.2,3734,Brisas de Comfasucre
-derecha,derecha,0,55,e-calle-32-con-carrera-15a-1,17908.8,3793,Brisas de Comfasucre
-derecha,derecha,0,56,e-calle-32-con-carrera-13-1,18261.1,3867,Brisas de Comfasucre
-derecha,derecha,0,57,e-calle-32-con-carrera-10-1,18580.1,3935,Brisas de Comfasucre
-derecha,derecha,0,58,e-carrera-9-con-calle-31-1,18853.8,3993,Brisas de Comfasucre
-derecha,derecha,0,59,e-calle-29-con-carrera-8b-1,19155.5,4057,Brisas de Comfasucre
-derecha,derecha,0,60,e-calle-29-con-carrera-6i-1,19457.3,4121,Brisas de Comfasucre
-derecha,derecha,0,61,e-calle-29-con-carrera-6d-1,19677.2,4167,Brisas de Comfasucre
-derecha,derecha,0,62,e-calle-29-con-carrera-4d-1,20020.9,4240,Brisas de Comfasucre
-derecha,derecha,0,63,i-estadio-20-de-enero-1,20284.5,4296,Brisas de Comfasucre
-derecha,derecha,0,64,e-calle-32-con-carrera-4a-1,20562.6,4355,Brisas de Comfasucre
-derecha,derecha,0,65,e-carrera-4-con-calle-31-1,20774.4,4400,Brisas de Comfasucre
-derecha,derecha,0,66,e-carrera-4-con-calle-29e-2,21078.0,4464,Brisas de Comfasucre
-derecha,derecha,0,67,e-brisas-de-comfasucre-1,21381.6,4528,Brisas de Comfasucre
+derecha,derecha,0,42,i-universidad-de-sucre-1,13970.0,2958,Brisas de Comfasucre
+derecha,derecha,0,43,e-calle-5a-con-carrera-24f-1,14292.2,3027,Brisas de Comfasucre
+derecha,derecha,0,44,e-carrera-19-con-carrera-20-1,14616.1,3095,Brisas de Comfasucre
+derecha,derecha,0,45,e-transversal-17-con-calle-6-1,14934.8,3163,Brisas de Comfasucre
+derecha,derecha,0,46,e-carrera-17-con-calle-8a-1,15250.7,3230,Brisas de Comfasucre
+derecha,derecha,0,47,e-carrera-17-con-calle-12-1,15569.8,3297,Brisas de Comfasucre
+derecha,derecha,0,48,e-calle-13b-con-carrera-15-1,15870.5,3361,Brisas de Comfasucre
+derecha,derecha,0,49,e-calle-15-con-carrera-16-1,16163.1,3423,Brisas de Comfasucre
+derecha,derecha,0,50,e-carrera-17-con-carrera-16a-1,16505.9,3495,Brisas de Comfasucre
+derecha,derecha,0,51,e-carrera-17-con-calle-20-1,16797.4,3557,Brisas de Comfasucre
+derecha,derecha,0,52,e-calle-21-con-carrera-15-1,17064.2,3614,Brisas de Comfasucre
+derecha,derecha,0,53,e-carrera-14-con-calle-22a-1,17369.7,3678,Brisas de Comfasucre
+derecha,derecha,0,54,e-calle-23-con-carrera-16-1,17641.0,3736,Brisas de Comfasucre
+derecha,derecha,0,55,e-carrera-17-con-calle-25a-1,17958.2,3803,Brisas de Comfasucre
+derecha,derecha,0,56,e-carrera-17-con-calle-28-1,18208.8,3856,Brisas de Comfasucre
+derecha,derecha,0,57,e-calle-28-con-carrera-16-1,18425.8,3902,Brisas de Comfasucre
+derecha,derecha,0,58,e-carrera-15c-con-calle-30-1,18790.9,3979,Brisas de Comfasucre
+derecha,derecha,0,59,e-calle-30-con-carrera-13-1,19127.6,4051,Brisas de Comfasucre
+derecha,derecha,0,60,e-calle-32-con-carrera-10a-1,19417.5,4112,Brisas de Comfasucre
+derecha,derecha,0,61,e-carrera-9-con-calle-31-1,19734.1,4179,Brisas de Comfasucre
+derecha,derecha,0,62,e-carrera-9-con-calle-29-1,20002.0,4236,Brisas de Comfasucre
+derecha,derecha,0,63,e-calle-29-con-carrera-6j-1,20315.3,4302,Brisas de Comfasucre
+derecha,derecha,0,64,e-calle-29-con-carrera-6d-1,20576.5,4358,Brisas de Comfasucre
+derecha,derecha,0,65,e-calle-29-con-carrera-4d-1,20920.2,4430,Brisas de Comfasucre
+derecha,derecha,0,66,i-estadio-20-de-enero-1,21183.8,4486,Brisas de Comfasucre
+derecha,derecha,0,67,e-calle-32-con-carrera-4a-1,21461.9,4545,Brisas de Comfasucre
+derecha,derecha,0,68,e-carrera-4-con-calle-31-1,21673.7,4590,Brisas de Comfasucre
+derecha,derecha,0,69,e-carrera-4-con-calle-29e-2,21977.3,4654,Brisas de Comfasucre
+derecha,derecha,0,70,e-brisas-de-comfasucre-1,22280.9,4718,Brisas de Comfasucre
+izquierda,izquierda,0,1,e-brisas-de-comfasucre-1,0.0,0,El Progreso
+izquierda,izquierda,0,2,e-calle-26f-con-carrera-6h-1,349.4,74,El Progreso
+izquierda,izquierda,0,3,e-carrera-8-con-calle-26b-1,626.9,133,El Progreso
+izquierda,izquierda,0,4,e-carrera-8-con-calle-25-1,940.8,199,El Progreso
+izquierda,izquierda,0,5,e-carrera-9-con-calle-24c-1,1250.7,265,El Progreso
+izquierda,izquierda,0,6,e-calle-24a-con-carrera-7a-1,1539.3,326,El Progreso
+izquierda,izquierda,0,7,e-carrera-5-con-calle-23d-1,1840.7,390,El Progreso
+izquierda,izquierda,0,8,e-calle-23-con-carrera-7a-1,2157.7,457,El Progreso
+izquierda,izquierda,0,9,e-carrera-9-con-calle-22-1,2495.5,528,El Progreso
+izquierda,izquierda,0,10,e-carrera-9-con-calle-17-1,2823.8,598,El Progreso
+izquierda,izquierda,0,11,e-carrera-9-con-calle-15c-1,3087.4,654,El Progreso
+izquierda,izquierda,0,12,i-normal-superior-1,3436.4,728,El Progreso
+izquierda,izquierda,0,13,e-calle-15-con-carrera-12a-1,3745.7,793,El Progreso
+izquierda,izquierda,0,14,e-calle-15-con-carrera-14-1,4071.2,862,El Progreso
+izquierda,izquierda,0,15,e-calle-15-con-carrera-17-1,4316.9,914,El Progreso
+izquierda,izquierda,0,16,e-carrera-17-con-carrera-16a-1,4593.5,973,El Progreso
+izquierda,izquierda,0,17,e-carrera-17-con-calle-20-1,4885.0,1034,El Progreso
+izquierda,izquierda,0,18,e-calle-23-con-carrera-19-1,5326.1,1128,El Progreso
+izquierda,izquierda,0,19,i-teatro-municipal-1,5602.3,1186,El Progreso
+izquierda,izquierda,0,20,i-clinica-las-penitas-1,6055.6,1282,El Progreso
+izquierda,izquierda,0,21,e-carrera-25-cerca-de-carrera-24-1,6344.7,1344,El Progreso
+izquierda,izquierda,0,22,e-carrera-25-con-calle-28-1,6582.7,1394,El Progreso
+izquierda,izquierda,0,23,e-carrera-25-con-calle-33-1,6813.1,1443,El Progreso
+izquierda,izquierda,0,24,e-carrera-25-con-calle-39-1,7149.2,1514,El Progreso
+izquierda,izquierda,0,25,e-calle-42a-con-carrera-22a-1,7484.8,1585,El Progreso
+izquierda,izquierda,0,26,i-el-progreso-1,7790.1,1650,Brisas de Comfasucre
+izquierda,izquierda,0,27,e-carrera-19-con-calle-40b-1,8091.7,1714,Brisas de Comfasucre
+izquierda,izquierda,0,28,e-carrera-19-con-calle-37-1,8434.6,1786,Brisas de Comfasucre
+izquierda,izquierda,0,29,e-carrera-19-con-calle-33-1,8723.6,1847,Brisas de Comfasucre
+izquierda,izquierda,0,30,e-calle-33-con-carrera-22e-1,9041.5,1915,Brisas de Comfasucre
+izquierda,izquierda,0,31,i-mercado-nuevo-1,9389.9,1988,Brisas de Comfasucre
+izquierda,izquierda,0,32,e-calle-33-con-carrera-25a-1,9695.8,2053,Brisas de Comfasucre
+izquierda,izquierda,0,33,e-calle-33-con-carrera-29-1,10035.4,2125,Brisas de Comfasucre
+izquierda,izquierda,0,34,i-alcaldia-de-sincelejo-1,10307.4,2183,Brisas de Comfasucre
+izquierda,izquierda,0,35,e-calle-28-con-carrera-25b-1,10551.3,2234,Brisas de Comfasucre
+izquierda,izquierda,0,36,e-calle-28-con-carrera-23a-1,10901.7,2309,Brisas de Comfasucre
+izquierda,izquierda,0,37,e-calle-28-con-carrera-22b-1,11185.4,2369,Brisas de Comfasucre
+izquierda,izquierda,0,38,i-monumento-las-vacas-1,11440.5,2423,Brisas de Comfasucre
+izquierda,izquierda,0,39,e-carrera-20-con-calle-25-1,11739.6,2486,Brisas de Comfasucre
+izquierda,izquierda,0,40,i-parque-santander-1,12087.5,2560,Brisas de Comfasucre
+izquierda,izquierda,0,41,e-carrera-19-con-calle-18c-1,12381.3,2622,Brisas de Comfasucre
+izquierda,izquierda,0,42,e-carrera-19-con-carrera-17-1,12656.9,2680,Brisas de Comfasucre
+izquierda,izquierda,0,43,i-cruz-de-mayo-1,12914.0,2735,Brisas de Comfasucre
+izquierda,izquierda,0,44,e-calle-14b-con-carrera-14-1,13224.2,2800,Brisas de Comfasucre
+izquierda,izquierda,0,45,e-calle-14b-con-carrera-12-1,13564.9,2873,Brisas de Comfasucre
+izquierda,izquierda,0,46,i-normal-superior-2,13870.7,2937,Brisas de Comfasucre
+izquierda,izquierda,0,47,e-calle-15-con-carrera-9-1,14173.4,3001,Brisas de Comfasucre
+izquierda,izquierda,0,48,e-calle-15-con-calle-13c-1,14534.6,3078,Brisas de Comfasucre
+izquierda,izquierda,0,49,e-carrera-4-con-calle-15-1,14892.7,3154,Brisas de Comfasucre
+izquierda,izquierda,0,50,e-carrera-4-con-carrera-4a-1,15204.6,3220,Brisas de Comfasucre
+izquierda,izquierda,0,51,e-carrera-4a-con-carrera-5-1,15443.8,3271,Brisas de Comfasucre
+izquierda,izquierda,0,52,e-calle-15-con-carrera-9-2,15825.5,3351,Brisas de Comfasucre
+izquierda,izquierda,0,53,e-carrera-9-con-calle-16c-1,16135.3,3417,Brisas de Comfasucre
+izquierda,izquierda,0,54,e-carrera-9-con-calle-21b-1,16445.9,3483,Brisas de Comfasucre
+izquierda,izquierda,0,55,e-carrera-9-con-calle-22e-1,16750.2,3547,Brisas de Comfasucre
+izquierda,izquierda,0,56,e-calle-23-con-carrera-5-1,17026.6,3606,Brisas de Comfasucre
+izquierda,izquierda,0,57,e-carrera-5-con-calle-24a-1,17356.5,3676,Brisas de Comfasucre
+izquierda,izquierda,0,58,e-carrera-8-con-calle-24c-1,17635.5,3735,Brisas de Comfasucre
+izquierda,izquierda,0,59,e-calle-24g-con-carrera-9-1,17890.6,3789,Brisas de Comfasucre
+izquierda,izquierda,0,60,e-carrera-8-con-calle-25f-1,18172.6,3848,Brisas de Comfasucre
+izquierda,izquierda,0,61,e-calle-26f-con-carrera-7-este-1,18490.9,3916,Brisas de Comfasucre
+izquierda,izquierda,0,62,e-carrera-6h-con-calle-27d-1,18801.5,3982,Brisas de Comfasucre
+izquierda,izquierda,0,63,e-carrera-6h-con-calle-28-1,19044.3,4033,Brisas de Comfasucre
+izquierda,izquierda,0,64,e-carrera-6d-con-calle-29-1,19318.1,4091,Brisas de Comfasucre
+izquierda,izquierda,0,65,e-calle-29-con-carrera-4d-1,19661.9,4164,Brisas de Comfasucre
+izquierda,izquierda,0,66,i-estadio-20-de-enero-1,19925.3,4220,Brisas de Comfasucre
+izquierda,izquierda,0,67,e-calle-32-con-carrera-4a-1,20203.5,4278,Brisas de Comfasucre
+izquierda,izquierda,0,68,e-carrera-4-con-calle-31-1,20415.2,4323,Brisas de Comfasucre
+izquierda,izquierda,0,69,e-carrera-4-con-calle-29e-2,20718.9,4388,Brisas de Comfasucre
+izquierda,izquierda,0,70,e-brisas-de-comfasucre-1,21080.4,4464,Brisas de Comfasucre

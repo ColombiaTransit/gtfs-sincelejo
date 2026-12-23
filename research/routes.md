@@ -11,17 +11,26 @@ A card of the municipality, without a date, lists these streets:
 
 [El Heraldo](https://www.elheraldo.co/sucre/2025/09/01/este-lunes-1-de-septiembre-empieza-a-operar-el-transporte-publico-masivo-de-pasajeros-en-sincelejo/) describes the same route as the one to the north.
 
-## The other route
+On the map of the card, the bus comes back by Carrera 17 from Calle 6 to Calle 15. It goes round a block at Cruz de Mayo and another one at Calle Nariño (Calle 21, Carrera 14, Calle 23). After Plaza Majagual it takes Calle 28, Carrera 15C and Calle 30 to Avenida Argelia. The list says only Carrera 24, Carrera 17, Calle Nariño and Plaza Majagual.
 
-No list of streets was found. The press calls it the route to the south. The city says that Altos de la Sabana and Venecia were added to "route B" on the first day. It is not certain that this is the same route.
+## Salida Izquierda
 
-Another card, also without a date, is about 10 extra buses at night after an event in the baseball stadium. Five buses go from La Selva to La Bucaramanga and five the other way, along 33 places:
+A second card, without a date, lists these streets:
+
+- **Out:** Brisas de Comfasucre, Calle 26F (Barlovento), Carrera 8 (Nuevo Pioneros), Calle 25, Carrera 9 (Camilo Torres), Calle 24, Carrera 8, Calle 24A (La Selva), Carrera 5, Calle 23, Avenida San Carlos, Calle 15, Carrera 17 (Calle Chacurí), Calle 23 (centre), Avenida Las Peñitas (Viva), Avenida Luis Carlos Galán, Calle 42A, El Progreso.
+- **Back:** El Progreso, Troncal de Occidente past El Zumbado, Mercado Nuevo, Conjunto Cerrado Las Acacias, Alcaldía Municipal, Avenida Luis Carlos Galán, Monumento Las Vacas, Parque Santander, Calle 20, Cruz de Mayo, Calle 14A, Carrera 15, Calle 14B, Institución Educativa Normal Superior, La Selva, Calle 24A, Carrera 8, Carrera 8 (Nuevo Pioneros), Calle 26F, Carrera 6D, Estadio Arturo Cumplido Sierra and Estadio 20 de Enero, Calle 32, Carrera 4, car park Brisas de Comfasucre.
+
+The map also shows a round past Carrera 4 after the Normal Superior. The list does not name it. It may be Altos de la Sabana, which the city added to "route B" on the first day, together with Venecia.
+
+## Extra buses at night
+
+A third card, also without a date, is about 10 extra buses at night after an event in the baseball stadium. Five buses go from La Selva to La Bucaramanga and five the other way, along 33 places:
 
 La Selva, Camilo Torres, Par Vial San Carlos, Cruz de Mayo, Versalles, Tierragrata, Universidad de Sucre, Puerta Roja, Libertad, Florencia, Los Paraguitas, Venecia I, Los Alpes, Cecar, Club Sincelejo, Cruz Roja, Jamar, Santa Cecilia, Progreso, El Zumbado, Parque Santander, Plaza Cultural Majagual, Alfonso López, Las Delicias, Cortijo, 20 de Enero, Bolívar, Maizal, Argelia, Brisas de Comfasucre, Pioneros, Las Colinas, La Bucaramanga.
 
 This is a special service, so it is not in the feed.
 
-In January 2024 the city [described a ring](https://www.alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/GRACIAS-AL-TRABAJO-ARTICULADO-DEL-ALCALDE-YAHIR-ACU%C3%91A-Y-METROSABANAS-LLEG%C3%93-A-SINCELEJO-EL-PRIMER-BUS-EL%C3%89CTRICO.aspx) for a trial with one electric bus, called Ruta del Corazón. It passes Pioneros, Las Colinas, Camilo Torres and Versalles, among others. It is not known if the other route follows it.
+In January 2024 the city [described a ring](https://www.alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/GRACIAS-AL-TRABAJO-ARTICULADO-DEL-ALCALDE-YAHIR-ACU%C3%91A-Y-METROSABANAS-LLEG%C3%93-A-SINCELEJO-EL-PRIMER-BUS-EL%C3%89CTRICO.aspx) for a trial with one electric bus, called Ruta del Corazón. It passes Pioneros, Las Colinas, Camilo Torres and Versalles, among others.
 
 ## Service
 

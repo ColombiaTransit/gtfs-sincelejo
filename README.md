@@ -4,7 +4,12 @@ GTFS feed for the Ruta del Corazón Verde, the city buses of Sincelejo, Sucre, C
 
 **Download:** https://github.com/ColombiaTransit/gtfs-sincelejo/releases/latest/download/gtfs-sincelejo.zip
 
-This feed is unofficial and not complete: it has only one of the two routes, the one that the city calls *Salida Derecha*. The hours and headway are from September 2025. All stops and passing times are estimates. The [release notes](https://github.com/ColombiaTransit/gtfs-sincelejo/releases/latest) list all assumptions.
+This feed is unofficial. The hours and headway are from September 2025. All stops and passing times are estimates. The [release notes](https://github.com/ColombiaTransit/gtfs-sincelejo/releases/latest) list all assumptions.
+
+| Route | From | Far end |
+|---|---|---|
+| Derecha | Brisas de Comfasucre | Cecar |
+| Izquierda | Brisas de Comfasucre | El Progreso |
 
 ## Building and releasing
 
@@ -23,6 +28,5 @@ This writes `build/gtfs-sincelejo.zip` from the tables in `data/`. The calendar 
 
 ## Next steps
 
-- Find the streets of the other route. The city may have a card for it like the one for *Salida Derecha*.
 - Check the current headway and the service on Sundays.
 - Find the list of stops.

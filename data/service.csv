@@ -2,3 +2,6 @@ pattern_id,service_id,start_time,end_time,headway_secs
 derecha,weekday,04:00:00,22:00:00,900
 derecha,saturday,04:00:00,22:00:00,900
 derecha,sunday,04:00:00,22:00:00,900
+izquierda,weekday,04:00:00,22:00:00,900
+izquierda,saturday,04:00:00,22:00:00,900
+izquierda,sunday,04:00:00,22:00:00,900
