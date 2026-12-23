@@ -38,7 +38,7 @@ Valid from {day(info['feed_start_date'])} to {day(info['feed_end_date'])}. {len(
 
 ## From published sources
 
-- **Routes:** two cards of the municipality, *Salida Derecha* and *Salida Izquierda*, have a list of streets and a map. They have no date.
+- **Routes:** two cards of the municipality of 31 August 2025, [*Salida Derecha*](https://www.instagram.com/p/DOChEYEjdui/) and [*Salida Izquierda*](https://www.alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/ESTE-LUNES,-ARRANCAN-LAS-BUSETAS-POR-LA-RUTA-DEL-CORAZ%C3%93N-VERDE-PARA-TRANSPORTAR-A-TODOS-LOS-CIUDADANOS.aspx), have a list of streets and a map.
 - **Hours:** [El Heraldo](https://www.elheraldo.co/sucre/2025/09/01/este-lunes-1-de-septiembre-empieza-a-operar-el-transporte-publico-masivo-de-pasajeros-en-sincelejo/) of 1 September 2025 says that the service runs from 04:00 to 23:00. It also describes the route to Cecar.
 - **Headway:** about 15 minutes, in a [message of the city](https://alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/CIUDADANOS-RESPONDEN-POSITIVAMENTE-A-LA-RUTA-DEL-CORAZ%C3%93N-VERDE-EN-SU-PRIMER-D%C3%8DA.aspx) about the first day.
 - **Later in 2026:** a [column of March](https://elintervencionista.com/mas-que-buses-el-reto-de-sostener-un-sistema-publico/) with complaints about the service, and an [article of November](https://elmeridiano.co/sucre/sincelejo/sincelejo-251-anos-una-ciudad-que-recupera-el-orgullo-y-mira-al-futuro-pga4m6) that names the system as an achievement.

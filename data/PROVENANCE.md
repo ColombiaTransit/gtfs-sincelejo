@@ -2,7 +2,7 @@
 
 Made on 23 December 2026 from:
 
-- **Route cards of the municipality, *Salida Derecha* and *Salida Izquierda*:** the streets in order and a small map. Undated, received as images on 23 December 2026.
+- **Route cards of the municipality, *Salida Derecha* and *Salida Izquierda*:** the streets in order and a small map. Published on 31 August 2025: Derecha on [Instagram](https://www.instagram.com/p/DOChEYEjdui/), Izquierda with the [message of the municipality](https://www.alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/ESTE-LUNES,-ARRANCAN-LAS-BUSETAS-POR-LA-RUTA-DEL-CORAZ%C3%93N-VERDE-PARA-TRANSPORTAR-A-TODOS-LOS-CIUDADANOS.aspx). Both were received as images on 23 December 2026.
 - **El Heraldo, 1 September 2025:** the hours, and the route to Cecar in words.
 - **Municipality of Sincelejo, 1 September 2025:** the headway. The website did not answer, so the text was read through a search engine.
 - **OpenStreetMap:** streets, crossings, landmarks and neighbourhoods.
@@ -19,7 +19,7 @@ The sources are listed in [routes.md](../research/routes.md).
 
 ## How it was made
 
-- **Lines:** the best path through the streets on the cards. The bends of the small maps were converted to coordinates to choose between nearby streets. Derecha is 22.3 km long and Izquierda 21.1 km. No part goes against a one-way street.
+- **Lines:** the best path through the streets on the cards. The bends of the small maps were converted to coordinates to choose between nearby streets. Derecha is 22.3 km long and Izquierda 21.1 km, together 43.4 km. The municipality gives "more than 44 kilometres" for the routes. No part goes against a one-way street.
 - **Avenida Argelia and Avenida Alfonso López** are both Calle 32, according to the [closed streets of January 2024](https://www.elheraldo.co/sucre/2024/01/15/sucre-sincelejo-se-alista-para-la-gran-cabalgata-del-20-de-enero-1062673/). Old bus routes in OpenStreetMap follow the same street.
 - **Travel time:** 17 km/h, an estimate.
 - **Stops:** at known places and just before crossings, 200 to 460 metres apart. There are no stops on the part of the Troncal where the bus only turns.
